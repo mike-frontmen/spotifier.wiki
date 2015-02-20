@@ -17,6 +17,21 @@
 - Extension -> Server "stop recording" (repeat process for the next track)
 
 ## Final workflow
-- Extension waits for the player to be fully loaded
+- Extension waits for spotify to be fully loaded
 - Extension shows page action icon (spotifier icon appears)
 - Extension watches the play/pause button
+- User plays a track
+- Extension sends the trackID to the Recorder
+- Extension pauses the player
+- Recorder gets the track info by the trackID
+- Recorder starts recording the audio input in "recordings"
+- Recorder sends a signal to the Extension to start playing
+- Extension starts watching the track duration time left field
+- When the time left field is at 0:
+  - Extension pauses the track
+  - Extension sends a signal to the Recorder to stop recording
+  - Recorder stops recording
+  - Recorder gets the cover artwork
+  - Recorder attaches the id3 metadata (name, artist name, cover image, etc.) 
+  - Recorder moves the recorded audio file in "complete"
+  - Recorder sends signal to the Extension to start playing the next track (and the process repeats)
