@@ -21,8 +21,8 @@
 - Extension shows page action icon (spotifier icon appears)
 - Extension watches the play/pause button
 - User plays a track
-- Extension sends the trackID to the Recorder
 - Extension pauses the player
+- Extension resets the current track (prev button)
 - Recorder gets the track info by the trackID
 - Recorder starts recording the audio input in "recordings"
 - Recorder sends a signal to the Extension to start playing
