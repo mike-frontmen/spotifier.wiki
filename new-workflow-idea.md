@@ -15,3 +15,8 @@
 - Extension -> setInterval with check the time-left field
 - Extension -> if time-left field === 00:00 -> press pause button
 - Extension -> Server "stop recording" (repeat process for the next track)
+
+## Final workflow
+- Extension waits for the player to be fully loaded
+- Extension shows page action icon (spotifier icon appears)
+- Extension watches the play/pause button
